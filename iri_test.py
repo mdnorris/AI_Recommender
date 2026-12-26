@@ -31,8 +31,8 @@ deployment_name = 'gpt-4o-2'
 # API info needed to call on OpenAI model
 client = AzureOpenAI(
     api_version='2024-06-01',  # This is a version that allows you to ask for logprobs
-    azure_endpoint='https://your-resource.openai.azure.com/',
-    api_key='REDACTED'
+    azure_endpoint=os.environ['AZURE_OPENAI_ENDPOINT'],
+    api_key=os.environ['AZURE_OPENAI_API_KEY']
 )
 
 
